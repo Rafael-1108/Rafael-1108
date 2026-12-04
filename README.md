@@ -1,10 +1,10 @@
 <h1 align="center" style="color:#FF3B3B; font-size:2.7rem;">
-  Hey, eu sou o Rafael!<br>
+  Hey, eu sou o Rafael o mais fiot da tropa!<br>
   <span style="font-size:1.4rem; color:#aaa;">Seja bem-vindo ao meu espaço dev 🚀</span>
 </h1>
 
 <p align="center" style="font-size:1.2rem;">
-  <b>Desenvolvedor Front-end | Especialista em HTML, CSS e JavaScript</b>
+  <b>Desenvolvedor Front-end | Especialista em sinuca, resenha</b>
 </p>
 
 <p align="center">
